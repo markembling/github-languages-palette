@@ -51,9 +51,9 @@
     </colour>
     <colour>
         <name>Elixir</name>
-        <r>109</r>
-        <g>74</g>
-        <b>126</b>
+        <r>136</r>
+        <g>71</g>
+        <b>185</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -267,6 +267,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>ARM Assembly</name>
+        <r>237</r>
+        <g>237</g>
+        <b>187</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>ASP.NET</name>
         <r>147</r>
         <g>0</g>
@@ -414,6 +421,20 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>ArkTS</name>
+        <r>0</r>
+        <g>127</g>
+        <b>255</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Artistic Style Configuration</name>
+        <r>142</r>
+        <g>167</g>
+        <b>254</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>AsciiDoc</name>
         <r>115</r>
         <g>160</g>
@@ -470,6 +491,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>AviSynth</name>
+        <r>107</r>
+        <g>92</g>
+        <b>149</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Avro IDL</name>
         <r>0</r>
         <g>64</g>
@@ -519,6 +547,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>BBC BASIC</name>
+        <r>0</r>
+        <g>68</g>
+        <b>153</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>BBCode</name>
         <r>201</r>
         <g>255</g>
@@ -558,6 +593,13 @@
         <r>165</r>
         <g>47</g>
         <b>77</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Bend</name>
+        <r>139</r>
+        <g>131</g>
+        <b>181</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -722,6 +764,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>CLLE</name>
+        <r>0</r>
+        <g>191</g>
+        <b>192</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>CMake</name>
         <r>218</r>
         <g>52</g>
@@ -831,6 +880,13 @@
         <r>34</r>
         <g>34</g>
         <b>34</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Cedar</name>
+        <r>81</r>
+        <g>115</g>
+        <b>46</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -967,6 +1023,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>Compact</name>
+        <r>61</r>
+        <g>107</g>
+        <b>252</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Component Pascal</name>
         <r>175</r>
         <g>206</g>
@@ -1058,6 +1121,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>DAX</name>
+        <r>247</r>
+        <g>225</g>
+        <b>123</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Dafny</name>
         <r>254</r>
         <g>235</g>
@@ -1079,6 +1149,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>DataFlex</name>
+        <r>255</r>
+        <g>95</g>
+        <b>31</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>DataWeave</name>
         <r>0</r>
         <g>58</g>
@@ -1097,6 +1174,13 @@
         <r>251</r>
         <g>238</g>
         <b>149</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Device Modeling Language</name>
+        <r>0</r>
+        <g>104</g>
+        <b>181</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -1188,6 +1272,13 @@
         <r>42</r>
         <g>240</g>
         <b>255</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>EasyCrypt</name>
+        <r>41</r>
+        <g>93</g>
+        <b>176</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -1702,6 +1793,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>Goose</name>
+        <r>64</r>
+        <g>224</g>
+        <b>207</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Gosu</name>
         <r>129</r>
         <g>147</g>
@@ -1783,6 +1881,13 @@
         <r>79</r>
         <g>57</g>
         <b>79</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>HLASM</name>
+        <r>42</r>
+        <g>168</g>
+        <b>74</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -2000,6 +2105,13 @@
         <r>22</r>
         <g>206</g>
         <b>198</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Indent Profile</name>
+        <r>84</r>
+        <g>70</g>
+        <b>58</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -2283,6 +2395,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>KerML</name>
+        <r>92</r>
+        <g>107</g>
+        <b>192</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>KerboScript</name>
         <r>65</r>
         <g>172</g>
@@ -2339,6 +2458,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>LLVM TableGen</name>
+        <r>109</r>
+        <g>139</g>
+        <b>61</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>LOLCODE</name>
         <r>204</r>
         <g>153</g>
@@ -2392,6 +2518,13 @@
         <r>242</r>
         <g>164</g>
         <b>65</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Lean</name>
+        <r>60</r>
+        <g>106</g>
+        <b>201</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -2542,6 +2675,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>METAFONT</name>
+        <r>138</r>
+        <g>74</g>
+        <b>42</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>MLIR</name>
         <r>94</r>
         <g>200</g>
@@ -2588,6 +2728,13 @@
         <r>126</r>
         <g>133</g>
         <b>141</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Maple</name>
+        <r>0</r>
+        <g>71</g>
+        <b>109</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -2651,6 +2798,13 @@
         <r>0</r>
         <g>120</g>
         <b>0</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>MetaPost</name>
+        <r>43</r>
+        <g>107</g>
+        <b>176</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -2851,9 +3005,9 @@
     </colour>
     <colour>
         <name>Nextflow</name>
-        <r>58</r>
-        <g>195</g>
-        <b>134</b>
+        <r>13</r>
+        <g>192</g>
+        <b>157</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -3127,6 +3281,13 @@
         <r>35</r>
         <g>76</g>
         <b>107</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>PL/I</name>
+        <r>15</r>
+        <g>97</g>
+        <b>253</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -3844,6 +4005,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>Silverstripe Templates</name>
+        <r>0</r>
+        <g>90</g>
+        <b>225</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Simple File Verification</name>
         <r>201</r>
         <g>191</g>
@@ -3855,6 +4023,20 @@
         <r>100</r>
         <g>230</g>
         <b>173</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Skip</name>
+        <r>222</r>
+        <g>164</g>
+        <b>131</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Skript</name>
+        <r>255</r>
+        <g>151</g>
+        <b>0</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -4054,6 +4236,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>SysML</name>
+        <r>63</r>
+        <g>81</g>
+        <b>181</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>SystemVerilog</name>
         <r>218</r>
         <g>225</g>
@@ -4100,6 +4289,13 @@
         <r>227</r>
         <g>140</g>
         <b>0</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>TSRX</name>
+        <r>110</r>
+        <g>0</g>
+        <b>255</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -4257,6 +4453,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>Uiua</name>
+        <r>199</r>
+        <g>125</g>
+        <b>255</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Unified Parallel C</name>
         <r>78</r>
         <g>54</g>
@@ -4376,6 +4579,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>Veryl</name>
+        <r>38</r>
+        <g>163</g>
+        <b>87</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>Vespa Schema Definition</name>
         <r>97</r>
         <g>215</g>
@@ -4401,6 +4611,13 @@
         <r>24</r>
         <g>159</g>
         <b>75</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>Vim9 Script</name>
+        <r>0</r>
+        <g>112</g>
+        <b>48</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -4443,6 +4660,13 @@
         <r>66</r>
         <g>241</g>
         <b>244</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>WESL</name>
+        <r>2</r>
+        <g>145</g>
+        <b>227</b>
         <opacity>100</opacity>
     </colour>
     <colour>
@@ -4698,6 +4922,13 @@
         <opacity>100</opacity>
     </colour>
     <colour>
+        <name>env-spec</name>
+        <r>245</r>
+        <g>153</g>
+        <b>85</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
         <name>fish</name>
         <r>73</r>
         <g>174</g>
@@ -4730,6 +4961,13 @@
         <r>29</r>
         <g>166</g>
         <b>224</b>
+        <opacity>100</opacity>
+    </colour>
+    <colour>
+        <name>lsFusion</name>
+        <r>45</r>
+        <g>193</g>
+        <b>246</b>
         <opacity>100</opacity>
     </colour>
     <colour>

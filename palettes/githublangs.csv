@@ -6,7 +6,7 @@ CoffeeScript,36,70,118,#244776
 CSS,102,50,153,#639
 Dart,0,180,170,#00b4ab
 DM,68,114,100,#447265
-Elixir,109,74,126,#6e4a7e
+Elixir,136,71,185,#8847b9
 Go,0,172,216,#00add8
 Groovy,66,152,184,#4298b8
 HTML,227,76,37,#e34c26
@@ -37,6 +37,7 @@ AMPL,229,238,187,#e6efbb
 ANTLR,157,195,255,#9dc3ff
 API Blueprint,41,204,167,#2acca8
 APL,90,129,100,#5a8164
+ARM Assembly,237,237,187,#eeb
 ASP.NET,147,0,255,#9400ff
 ATS,26,197,32,#1ac620
 ActionScript,136,42,15,#882b0f
@@ -58,6 +59,8 @@ Apex,23,150,192,#1797c0
 Apollo Guidance Computer,10,61,145,#0b3d91
 AppleScript,16,30,31,#101f1f
 Arc,169,42,253,#aa2afe
+ArkTS,0,127,255,#0080ff
+Artistic Style Configuration,142,167,254,#8ea8ff
 AsciiDoc,115,160,196,#73a0c5
 AspectJ,168,86,176,#a957b0
 Assembly,109,76,19,#6e4c13
@@ -66,6 +69,7 @@ Asymptote,255,0,0,#f00
 Augeas,156,193,51,#9cc134
 AutoHotkey,101,147,185,#6594b9
 AutoIt,28,53,82,#1c3552
+AviSynth,107,92,149,#6c5d95
 Avro IDL,0,64,255,#0040ff
 Awk,195,14,154,#c30e9b
 B,218,118,102,#da7666
@@ -73,12 +77,14 @@ B (Formal Method),137,168,197,#8aa8c5
 B4X,0,228,255,#00e4ff
 BAML,168,84,247,#a855f7
 BASIC,255,0,0,#f00
+BBC BASIC,0,68,153,#049
 BBCode,201,255,65,#caff42
 BIRD2,181,214,228,#b6d7e4
 BQN,43,112,103,#2b7067
 Ballerina,255,79,0,#ff5000
 Batchfile,192,240,46,#c1f12e
 Beef,165,47,77,#a52f4e
+Bend,139,131,181,#8b83b5
 Berry,21,161,60,#15a13c
 BibTeX,119,135,153,#789
 Bicep,81,153,185,#519aba
@@ -102,6 +108,7 @@ BuildStream,0,106,255,#006bff
 C3,36,98,235,#2563eb
 CAP CDS,0,145,209,#0092d1
 CLIPS,0,163,0,#00a300
+CLLE,0,191,192,#00c0c0
 CMake,218,52,52,#da3434
 COLLADA,241,164,42,#f1a42b
 CQL,0,96,145,#006091
@@ -118,6 +125,7 @@ CameLIGO,58,225,50,#3be133
 Cangjie,0,134,139,#00868b
 Cap'n Proto,196,39,39,#c42727
 Carbon,34,34,34,#222
+Cedar,81,115,46,#51732f
 Ceylon,223,164,52,#dfa535
 Chapel,141,198,62,#8dc63f
 ChucK,62,128,0,#3f8000
@@ -137,6 +145,7 @@ ColdFusion,237,44,213,#ed2cd6
 ColdFusion CFC,237,44,213,#ed2cd6
 Common Lisp,63,182,139,#3fb68b
 Common Workflow Language,181,48,75,#b5314c
+Compact,61,107,252,#3d6bfc
 Component Pascal,175,206,78,#b0ce4e
 Cooklang,225,90,41,#e15a29
 Crystal,0,1,0,#000100
@@ -150,12 +159,15 @@ Cypher,52,192,235,#34c0eb
 Cython,254,223,90,#fedf5b
 D,186,89,93,#ba595e
 D2,81,109,232,#526ee8
+DAX,247,225,123,#f7e17c
 Dafny,254,235,37,#ffec25
 Darcs Patch,142,255,34,#8eff23
 Daslang,211,211,211,#d3d3d3
+DataFlex,255,95,31,#ff5f1f
 DataWeave,0,58,82,#003a52
 Debian Package Control File,215,7,80,#d70751
 DenizenScript,251,238,149,#fbee96
+Device Modeling Language,0,104,181,#0068b5
 Dhall,223,175,255,#dfafff
 DirectX 3D File,170,206,96,#aace60
 Dockerfile,56,76,84,#384d54
@@ -169,6 +181,7 @@ ECLiPSe,0,29,157,#001d9d
 EJS,169,30,79,#a91e50
 EQ,167,133,73,#a78649
 Earthly,42,240,255,#2af0ff
+EasyCrypt,41,93,176,#2a5db0
 Easybuild,6,148,6,#069406
 Ecere Projects,145,56,96,#913960
 Ecmarkup,235,129,48,#eb8131
@@ -242,6 +255,7 @@ Go Template,0,172,216,#00add8
 Go Workspace,0,172,216,#00add8
 Godot Resource,53,84,112,#355570
 Golo,136,86,41,#88562a
+Goose,64,224,207,#40e0d0
 Gosu,129,147,127,#82937f
 Grace,97,95,139,#615f8b
 Gradle,2,48,58,#02303a
@@ -254,6 +268,7 @@ GtkRC,126,230,25,#7fe719
 HAProxy,16,108,169,#106da9
 HCL,131,79,185,#844fba
 HIP,79,57,79,#4f3a4f
+HLASM,42,168,74,#2ba84a
 HLSL,170,206,96,#aace60
 HOCON,159,248,238,#9ff8ee
 HTML+ECR,46,16,82,#2e1052
@@ -285,6 +300,7 @@ Ignore List,0,0,0,#000
 ImHex Pattern Language,58,106,224,#3a6be0
 ImageJ Macro,153,169,255,#9af
 Imba,22,206,198,#16cec6
+Indent Profile,84,70,58,#54463a
 Inno Setup,38,74,153,#264b99
 Io,169,24,140,#a9188d
 Ioke,7,129,147,#078193
@@ -325,6 +341,7 @@ KFramework,65,149,196,#4195c5
 KRL,39,67,10,#28430a
 Kaitai Struct,119,58,55,#773b37
 KakouneScript,111,128,65,#6f8042
+KerML,92,107,192,#5c6bc0
 KerboScript,65,172,240,#41adf0
 KiCad Layout,47,74,171,#2f4aab
 KiCad Legacy Layout,47,74,171,#2f4aab
@@ -333,6 +350,7 @@ KoLmafia ASH,185,216,185,#b9d9b9
 Koka,32,80,102,#215166
 LFE,76,48,35,#4c3023
 LLVM,24,86,25,#185619
+LLVM TableGen,109,139,61,#6e8b3d
 LOLCODE,204,153,0,#c90
 LSL,61,153,112,#3d9970
 LabVIEW,254,222,5,#fede06
@@ -341,6 +359,7 @@ Langium,43,140,135,#2c8c87
 Lark,40,127,185,#2980b9
 Lasso,153,153,153,#999
 Latte,242,164,65,#f2a542
+Lean,60,106,201,#3d6ac9
 Leo,195,255,194,#c4ffc2
 Less,28,54,93,#1d365d
 Lex,219,201,0,#dbca00
@@ -362,6 +381,7 @@ M3U,23,156,125,#179c7d
 MATLAB,225,102,55,#e16737
 MAXScript,0,165,166,#00a6a6
 MDX,252,178,43,#fcb32c
+METAFONT,138,74,42,#8a4a2b
 MLIR,94,200,219,#5ec8db
 MQL4,97,167,214,#62a8d6
 MQL5,73,117,184,#4a76b8
@@ -369,6 +389,7 @@ MTML,182,225,244,#b7e1f4
 Macaulay2,216,255,255,#d8ffff
 Makefile,65,120,24,#427819
 Mako,126,133,141,#7e858d
+Maple,0,71,109,#00476d
 Markdown,8,62,161,#083fa1
 Marko,65,191,242,#42bff2
 Mask,249,119,50,#f97732
@@ -378,6 +399,7 @@ MeTTa,105,89,205,#6a5acd
 Mercury,255,43,43,#ff2b2b
 Mermaid,255,53,111,#ff3670
 Meson,0,120,0,#007800
+MetaPost,43,107,176,#2b6cb0
 Metal,142,19,233,#8f14e9
 MiniScript,75,74,85,#4b4a56
 MiniYAML,254,17,17,#f11
@@ -406,7 +428,7 @@ NetLinx,9,160,255,#0aa0ff
 NetLinx+ERB,115,127,170,#747faa
 NetLogo,255,98,117,#ff6375
 NewLisp,135,174,215,#87aed7
-Nextflow,58,195,134,#3ac486
+Nextflow,13,192,157,#0dc09d
 Nginx,0,150,56,#009639
 Nickel,224,195,252,#e0c3fc
 Nim,255,194,0,#ffc200
@@ -446,6 +468,7 @@ Oz,249,182,56,#fab738
 P4,112,85,181,#7055b5
 PDDL,12,0,255,#0d00ff
 PEG.js,35,76,107,#234d6b
+PL/I,15,97,253,#0f62fe
 PLSQL,218,216,216,#dad8d8
 PLpgSQL,50,103,144,#336790
 POV-Ray SDL,106,171,101,#6bac65
@@ -548,8 +571,11 @@ Self,5,121,170,#0579aa
 ShaderLab,33,43,55,#222c37
 ShellCheck Config,206,207,203,#cecfcb
 Shen,18,15,20,#120f14
+Silverstripe Templates,0,90,225,#005ae1
 Simple File Verification,201,191,237,#c9bfed
 Singularity,100,230,173,#64e6ad
+Skip,222,164,131,#dea584
+Skript,255,151,0,#ff9800
 Slang,31,190,201,#1fbec9
 Slash,0,125,255,#007eff
 Slice,0,62,162,#003fa2
@@ -578,6 +604,7 @@ Survex data,255,204,153,#fc9
 Svelte,255,61,0,#ff3e00
 Sway,0,245,139,#00f58c
 Sweave,25,139,230,#198ce7
+SysML,63,81,181,#3f51b5
 SystemVerilog,218,225,194,#dae1c2
 TI Program,159,170,135,#a0aa87
 TL-Verilog,196,0,35,#c40023
@@ -585,6 +612,7 @@ TLA,74,0,121,#4b0079
 TMDL,240,201,18,#f0c913
 TOML,156,65,32,#9c4221
 TSQL,227,140,0,#e38c00
+TSRX,110,0,255,#6f00ff
 TSV,35,115,70,#237346
 TSX,48,120,198,#3178c6
 TXL,0,120,184,#0178b8
@@ -607,6 +635,7 @@ Turing,206,20,42,#cf142b
 Twig,192,208,38,#c1d026
 TypeSpec,74,53,101,#4a3665
 Typst,34,157,173,#239dad
+Uiua,199,125,255,#c87dff
 Unified Parallel C,78,54,23,#4e3617
 Unity3D Asset,33,43,55,#222c37
 Uno,153,50,204,#93c
@@ -624,16 +653,19 @@ Velocity Template Language,80,124,254,#507cff
 Vento,255,0,127,#ff0080
 Verilog,177,183,248,#b2b7f8
 Verse,80,142,248,#518ef8
+Veryl,38,163,87,#27a357
 Vespa Schema Definition,97,215,144,#61d790
 Vim Help File,24,159,75,#199f4b
 Vim Snippet,24,159,75,#199f4b
 Vim script,24,159,75,#199f4b
+Vim9 Script,0,112,48,#007030
 Visual Basic .NET,148,92,183,#945db7
 Visual Basic 6.0,44,99,83,#2c6353
 Volt,31,31,31,#1f1f1f
 Vue,65,184,131,#41b883
 Vyper,159,76,242,#9f4cf2
 WDL,66,241,244,#42f1f4
+WESL,2,145,227,#0391e3
 WGSL,25,94,154,#1a5e9a
 Web Ontology Language,91,112,189,#5b70bd
 WebAssembly,4,19,59,#04133b
@@ -670,11 +702,13 @@ Zimpl,213,119,17,#d67711
 Zmodel,255,112,0,#ff7100
 crontab,233,215,172,#ead7ac
 eC,145,56,96,#913960
+env-spec,245,153,85,#f59956
 fish,73,174,71,#4aae47
 hoon,0,177,112,#00b171
 iCalendar,236,86,76,#ec564c
 jq,199,37,78,#c7254e
 kvlang,29,166,224,#1da6e0
+lsFusion,45,193,246,#2dc1f7
 mIRC Script,61,86,195,#3d57c3
 mcfunction,226,39,55,#e22837
 mdsvex,95,158,160,#5f9ea0
